@@ -1,24 +1,30 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-
-    <title>@krusli</title>
-    <base href="/">
-  <link rel="stylesheet" href="styles.001981428a5442e84511.css"></head>
-  <body>
-    <app-root></app-root>
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
-  <script type="text/javascript" src="runtime.a5dd35324ddfd942bef1.js"></script><script type="text/javascript" src="polyfills.4987ce39fa522529e62b.js"></script><script type="text/javascript" src="main.fb195cbb7382638d7d01.js"></script></body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Page not found | @krusli</title><meta name="robots" content="noindex"><meta property="og:title" content="Page not found | @krusli"><meta name="theme-color" content="#fffdfa"><script>
+      // Inline so the right theme is set before the first paint.
+      (() => {
+        const system = matchMedia('(prefers-color-scheme: dark)');
+        const systemTheme = () => (system.matches ? 'dark' : 'light');
+        let saved = null;
+        try {
+          saved = localStorage.getItem('theme');
+        } catch {}
+        const apply = () => {
+          const theme = saved === 'light' || saved === 'dark' ? saved : systemTheme();
+          document.documentElement.dataset.theme = theme;
+          document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#141110' : '#fffdfa';
+          document.dispatchEvent(new Event('themechange'));
+        };
+        // Choosing the system's own theme goes back to following the system.
+        window.setTheme = (theme) => {
+          saved = theme === systemTheme() ? null : theme;
+          try {
+            if (saved) localStorage.setItem('theme', saved);
+            else localStorage.removeItem('theme');
+          } catch {}
+          apply();
+        };
+        system.addEventListener('change', apply);
+        apply();
+      })();
+    </script><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>@font-face{font-family:Atkinson Hyperlegible Next Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/atkinson-hyperlegible-next-latin-ext-wght-normal.CEqc2yT1.woff2)format("woff2-variations");unicode-range:U+20,U+A0,U+100-107,U+10A-113,U+116-11B,U+11E-123,U+126-127,U+12A-12B,U+12E-130,U+132-133,U+136-137,U+139-13E,U+141-148,U+150-151,U+154-155,U+158-15B,U+15E-165,U+16A-16B,U+16E-17E,U+192,U+218-21B,U+237,U+2C7,U+2C9,U+2DD,U+300-301,U+303-304,U+308,U+1E80-1E85,U+1E9E,U+1EF2-1EF3,U+2020,U+20B9,U+2113}@font-face{font-family:Atkinson Hyperlegible Next Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/atkinson-hyperlegible-next-latin-wght-normal.C_xdwKcO.woff2)format("woff2-variations");unicode-range:U+20-7E,U+A0-AC,U+AE-B4,U+B6-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+300-301,U+303-304,U+308,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2212,U+2215}@font-face{font-family:Atkinson Hyperlegible Next Variable;font-style:normal;font-display:swap;font-weight:200 800;src:url(/_astro/atkinson-hyperlegible-next-extra-wght-normal.B7--D2re.woff2)format("woff2-variations");unicode-range:U+2D8-2D9,U+2DB,U+302,U+306-307,U+30A-30C,U+312,U+326-328,U+394,U+3A9,U+3BC,U+3C0,U+2021,U+2030,U+212E,U+2202,U+220F,U+2211,U+2219-221A,U+221E,U+222B,U+2248,U+2260,U+2264-2265,U+25CA,U+266A}:root{color-scheme:light;--bg:#fffdfa;--halo:#f7e6d4;--hot:#e8a868;--cool:#dda295;--core:#f2cb94;--ink:#24140c;--ink-soft:#6b5548;--rule:#ddd3c9;--line:#24140c4d;--press:#24140c1a}:root[data-theme=dark]{color-scheme:dark;--bg:#141110;--halo:#2f1d15;--hot:#844a20;--cool:#532a30;--core:#925826;--ink:#fff4e8;--ink-soft:#c9b3a4;--rule:#3d3430;--line:#fff4e852;--press:#fff4e824}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;margin:0;font:400 1.125rem/1.6 Atkinson Hyperlegible Next Variable,sans-serif}h1,h2,h3{letter-spacing:-.02em;text-wrap:balance;line-height:1.15}a{color:inherit;text-underline-offset:3px}::selection{background:var(--ink);color:var(--bg)}:focus-visible{outline-offset:2px;outline:3px solid}.press{-webkit-tap-highlight-color:transparent;border-radius:4px;text-decoration:none;transition:background-color .15s,transform .2s cubic-bezier(.16,1,.3,1)}.press:hover{background:var(--press)}.press:active{transform:scale(.94);box-shadow:inset 0 0 0 1px}@media (prefers-reduced-motion:reduce){.press{transition:none}.press:active{transform:none}}button[data-astro-cid-l6lhmie6]{z-index:1;top:max(12px, env(safe-area-inset-top));right:max(12px, env(safe-area-inset-right));width:48px;height:48px;color:inherit;cursor:pointer;background:0 0;border:0;place-items:center;padding:0;display:grid;position:absolute}[data-theme=dark] .moon[data-astro-cid-l6lhmie6],:root:not([data-theme=dark]) .sun[data-astro-cid-l6lhmie6],:root:not([data-theme]) button[data-astro-cid-l6lhmie6]{display:none}
+.page[data-astro-cid-ybatimd6]{max-width:44rem;margin:0 auto;padding:24px 24px 80px}header[data-astro-cid-ybatimd6] a[data-astro-cid-ybatimd6]{align-items:center;min-height:48px;margin-left:-12px;padding:0 12px;font-weight:650;display:inline-flex}main[data-astro-cid-ybatimd6]{margin-top:48px}main[data-astro-cid-ybatimd6] h1{margin:0;font-size:clamp(2.25rem,7vw,3.25rem)}
+</style></head><body><div class="page" data-astro-cid-ybatimd6><header data-astro-cid-ybatimd6><a class="press" href="/" data-astro-cid-ybatimd6>@krusli</a></header><main data-astro-cid-ybatimd6><h1>Page not found</h1><p>This page doesn't exist, or it was on the old site. <a href="/">Go to the home page</a>.</p></main></div><button type="button" class="press" aria-label="Dark mode" data-astro-cid-l6lhmie6><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon moon" aria-hidden="true" data-astro-cid-l6lhmie6="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun sun" aria-hidden="true" data-astro-cid-l6lhmie6="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg></button><script type="module">var e=document.documentElement,t=document.querySelector(`button[aria-label="Dark mode"]`),n=()=>t?.setAttribute(`aria-pressed`,String(e.dataset.theme===`dark`));t?.addEventListener(`click`,()=>window.setTheme(e.dataset.theme===`dark`?`light`:`dark`)),document.addEventListener(`themechange`,n),n();</script></body></html>
